@@ -214,9 +214,9 @@
       "142_layWaste": "損壊",
       "143_underYourThumb": "支配下",
       "144_celestialWitness": "天界の証人",
-      "145_funnyBusiness": "Funny Business",
-      "146_killSpree": "Kill Spree",
-      "147_laughingstock": "Laughingstock",
+      "145_funnyBusiness": "悪ふざけ",
+      "146_killSpree": "連続殺人",
+      "147_laughingstock": "笑いもの",
       "desc": {}
     },
     "survivor": {
@@ -396,9 +396,9 @@
       "173_steadfast": "着実",
       "174_salvationsCry": "救いの叫び",
       "175_fruitsOfYourLabor": "努力の賜物",
-      "176_bestGiftEver": "Best Gift Ever",
-      "177_sharedTrauma": "Shared Trauma",
-      "178_valkyriesRage": "Valkyrie's Rage",
+      "176_bestGiftEver": "最高の贈り物",
+      "177_sharedTrauma": "トラウマの共有",
+      "178_valkyriesRage": "戦乙女の怒り",
       "desc": {}
     }
   }
